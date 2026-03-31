@@ -1,0 +1,35 @@
+Meeting: Sprint 24 Requirements Review
+Date: 2026-03-30
+Participants: Sarah (PM), Alex (Dev), Jordan (QA)
+
+Sarah: Okay let's talk about PROJ-123, the user profile feature. Alex, what's the current status?
+
+Alex: The basic profile page is done. Right now we show the avatar, display name, and email. The design doc says we should also show the join date but I haven't built that yet.
+
+Sarah: Actually, I want to talk about that. I had a conversation with the CEO yesterday and we've decided to remove the join date from the profile page entirely. Users felt it was unnecessary information.
+
+Alex: So we're dropping the join date field completely?
+
+Sarah: Yes. Remove it from the UI and we don't need to expose it via the API either. The requirement is now that the profile page only shows avatar, display name, email, and bio.
+
+Jordan: What about the bio field? The design doc says it's optional but I don't see it in the current build.
+
+Alex: It's not implemented yet. I was waiting on the character limit decision.
+
+Sarah: Good point. We agreed in the last meeting to set the bio limit at 160 characters, same as Twitter. That's confirmed — 160 characters maximum.
+
+Alex: Got it. And is the bio field still optional?
+
+Sarah: Yes, bio remains optional. But when it's empty we should show a placeholder that says "No bio yet" rather than just leaving it blank.
+
+Jordan: I'll update the test cases for that. Also, one more thing — the design doc says the profile picture upload should support JPG and PNG. Can we also support WebP? A lot of modern devices default to WebP.
+
+Sarah: Yes, let's add WebP support. So the accepted formats are now JPG, PNG, and WebP.
+
+Alex: Max file size is still 5MB?
+
+Sarah: Yes, 5MB limit stays the same.
+
+Jordan: Perfect. I'll make sure to add WebP test cases.
+
+Sarah: Great. Let's move on to PROJ-124.
